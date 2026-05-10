@@ -2,8 +2,6 @@
 .DS_Store
 Thumbs.db
 
-# Images (personal, not part of knowledge base)
-*.jpg
-*.jpeg
-*.png
-*.gif
+# Images in root (personal/misc)
+/07d9edf7882b91f69a5911eeeb6fd23.jpg
+/456297c0bc05738867357471c60e7c4.jpg
