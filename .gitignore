@@ -1,0 +1,9 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Images (personal, not part of knowledge base)
+*.jpg
+*.jpeg
+*.png
+*.gif
